@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T20:58:00.496Z",
+ "generatedAt": "2026-12-05T07:58:25.042Z",
  "enabled": true,
  "proposals": [
   {
@@ -10,13 +10,13 @@
    "upstream": "celtera/avendish",
    "kind": "sha",
    "currentRef": "0eaeb500beb98b341078404e97e899b9d3e35bf9",
-   "targetRef": "6da68262a5b442561aca8048ed085c5b4e4ac962",
-   "targetDisplay": "6da68262a5b4 (main)",
-   "behindCommits": 201,
-   "behindDays": 150,
+   "targetRef": "94e50ad56eccccb87a0e92c870f5786e31b00866",
+   "targetDisplay": "94e50ad56ecc (main)",
+   "behindCommits": 202,
+   "behindDays": 151,
    "branch": "chore/bump-sat-fheel-hrv-algorithms/avendish",
-   "title": "chore(deps): bump Avendish to 6da68262a5b4 (main)",
-   "compareUrl": "https://github.com/celtera/avendish/compare/0eaeb500beb98b341078404e97e899b9d3e35bf9...6da68262a5b442561aca8048ed085c5b4e4ac962"
+   "title": "chore(deps): bump Avendish to 94e50ad56ecc (main)",
+   "compareUrl": "https://github.com/celtera/avendish/compare/0eaeb500beb98b341078404e97e899b9d3e35bf9...94e50ad56eccccb87a0e92c870f5786e31b00866"
   },
   {
    "repo": "ossia/score-addon-onnx",
@@ -26,13 +26,13 @@
    "upstream": "celtera/avendish",
    "kind": "sha",
    "currentRef": "558744dcd18657163a1d6955ed9992188e00e8ad",
-   "targetRef": "6da68262a5b442561aca8048ed085c5b4e4ac962",
-   "targetDisplay": "6da68262a5b4 (main)",
-   "behindCommits": 199,
-   "behindDays": 148,
+   "targetRef": "94e50ad56eccccb87a0e92c870f5786e31b00866",
+   "targetDisplay": "94e50ad56ecc (main)",
+   "behindCommits": 200,
+   "behindDays": 149,
    "branch": "chore/bump-score-addon-onnx/avendish",
-   "title": "chore(deps): bump Avendish to 6da68262a5b4 (main)",
-   "compareUrl": "https://github.com/celtera/avendish/compare/558744dcd18657163a1d6955ed9992188e00e8ad...6da68262a5b442561aca8048ed085c5b4e4ac962"
+   "title": "chore(deps): bump Avendish to 94e50ad56ecc (main)",
+   "compareUrl": "https://github.com/celtera/avendish/compare/558744dcd18657163a1d6955ed9992188e00e8ad...94e50ad56eccccb87a0e92c870f5786e31b00866"
   },
   {
    "repo": "sat-mtl/sherpa-plugins",
@@ -42,13 +42,13 @@
    "upstream": "celtera/avendish",
    "kind": "sha",
    "currentRef": "64e1b98dbc227b7df079561b4aa9e66330e47263",
-   "targetRef": "6da68262a5b442561aca8048ed085c5b4e4ac962",
-   "targetDisplay": "6da68262a5b4 (main)",
-   "behindCommits": 69,
-   "behindDays": 53,
+   "targetRef": "94e50ad56eccccb87a0e92c870f5786e31b00866",
+   "targetDisplay": "94e50ad56ecc (main)",
+   "behindCommits": 70,
+   "behindDays": 54,
    "branch": "chore/bump-sherpa-plugins/avendish",
-   "title": "chore(deps): bump Avendish to 6da68262a5b4 (main)",
-   "compareUrl": "https://github.com/celtera/avendish/compare/64e1b98dbc227b7df079561b4aa9e66330e47263...6da68262a5b442561aca8048ed085c5b4e4ac962"
+   "title": "chore(deps): bump Avendish to 94e50ad56ecc (main)",
+   "compareUrl": "https://github.com/celtera/avendish/compare/64e1b98dbc227b7df079561b4aa9e66330e47263...94e50ad56eccccb87a0e92c870f5786e31b00866"
   },
   {
    "repo": "celtera/avendish-audio-processor-template",
@@ -58,13 +58,13 @@
    "upstream": "celtera/avendish",
    "kind": "sha",
    "currentRef": "e6b99f3d8ccfce3fad55833d14949af545bfc1c3",
-   "targetRef": "6da68262a5b442561aca8048ed085c5b4e4ac962",
-   "targetDisplay": "6da68262a5b4 (main)",
-   "behindCommits": 2,
-   "behindDays": 12,
+   "targetRef": "94e50ad56eccccb87a0e92c870f5786e31b00866",
+   "targetDisplay": "94e50ad56ecc (main)",
+   "behindCommits": 3,
+   "behindDays": 13,
    "branch": "chore/bump-avendish-audio-processor-template/avendish",
-   "title": "chore(deps): bump Avendish to 6da68262a5b4 (main)",
-   "compareUrl": "https://github.com/celtera/avendish/compare/e6b99f3d8ccfce3fad55833d14949af545bfc1c3...6da68262a5b442561aca8048ed085c5b4e4ac962"
+   "title": "chore(deps): bump Avendish to 94e50ad56ecc (main)",
+   "compareUrl": "https://github.com/celtera/avendish/compare/e6b99f3d8ccfce3fad55833d14949af545bfc1c3...94e50ad56eccccb87a0e92c870f5786e31b00866"
   },
   {
    "repo": "celtera/avendish-data-processor-template",
@@ -74,13 +74,13 @@
    "upstream": "celtera/avendish",
    "kind": "sha",
    "currentRef": "e6b99f3d8ccfce3fad55833d14949af545bfc1c3",
-   "targetRef": "6da68262a5b442561aca8048ed085c5b4e4ac962",
-   "targetDisplay": "6da68262a5b4 (main)",
-   "behindCommits": 2,
-   "behindDays": 12,
+   "targetRef": "94e50ad56eccccb87a0e92c870f5786e31b00866",
+   "targetDisplay": "94e50ad56ecc (main)",
+   "behindCommits": 3,
+   "behindDays": 13,
    "branch": "chore/bump-avendish-data-processor-template/avendish",
-   "title": "chore(deps): bump Avendish to 6da68262a5b4 (main)",
-   "compareUrl": "https://github.com/celtera/avendish/compare/e6b99f3d8ccfce3fad55833d14949af545bfc1c3...6da68262a5b442561aca8048ed085c5b4e4ac962"
+   "title": "chore(deps): bump Avendish to 94e50ad56ecc (main)",
+   "compareUrl": "https://github.com/celtera/avendish/compare/e6b99f3d8ccfce3fad55833d14949af545bfc1c3...94e50ad56eccccb87a0e92c870f5786e31b00866"
   },
   {
    "repo": "celtera/avendish-geometry-processor-template",
@@ -90,13 +90,13 @@
    "upstream": "celtera/avendish",
    "kind": "sha",
    "currentRef": "e6b99f3d8ccfce3fad55833d14949af545bfc1c3",
-   "targetRef": "6da68262a5b442561aca8048ed085c5b4e4ac962",
-   "targetDisplay": "6da68262a5b4 (main)",
-   "behindCommits": 2,
-   "behindDays": 12,
+   "targetRef": "94e50ad56eccccb87a0e92c870f5786e31b00866",
+   "targetDisplay": "94e50ad56ecc (main)",
+   "behindCommits": 3,
+   "behindDays": 13,
    "branch": "chore/bump-avendish-geometry-processor-template/avendish",
-   "title": "chore(deps): bump Avendish to 6da68262a5b4 (main)",
-   "compareUrl": "https://github.com/celtera/avendish/compare/e6b99f3d8ccfce3fad55833d14949af545bfc1c3...6da68262a5b442561aca8048ed085c5b4e4ac962"
+   "title": "chore(deps): bump Avendish to 94e50ad56ecc (main)",
+   "compareUrl": "https://github.com/celtera/avendish/compare/e6b99f3d8ccfce3fad55833d14949af545bfc1c3...94e50ad56eccccb87a0e92c870f5786e31b00866"
   },
   {
    "repo": "celtera/avendish-ml-processor-template",
@@ -106,13 +106,13 @@
    "upstream": "celtera/avendish",
    "kind": "sha",
    "currentRef": "e6b99f3d8ccfce3fad55833d14949af545bfc1c3",
-   "targetRef": "6da68262a5b442561aca8048ed085c5b4e4ac962",
-   "targetDisplay": "6da68262a5b4 (main)",
-   "behindCommits": 2,
-   "behindDays": 12,
+   "targetRef": "94e50ad56eccccb87a0e92c870f5786e31b00866",
+   "targetDisplay": "94e50ad56ecc (main)",
+   "behindCommits": 3,
+   "behindDays": 13,
    "branch": "chore/bump-avendish-ml-processor-template/avendish",
-   "title": "chore(deps): bump Avendish to 6da68262a5b4 (main)",
-   "compareUrl": "https://github.com/celtera/avendish/compare/e6b99f3d8ccfce3fad55833d14949af545bfc1c3...6da68262a5b442561aca8048ed085c5b4e4ac962"
+   "title": "chore(deps): bump Avendish to 94e50ad56ecc (main)",
+   "compareUrl": "https://github.com/celtera/avendish/compare/e6b99f3d8ccfce3fad55833d14949af545bfc1c3...94e50ad56eccccb87a0e92c870f5786e31b00866"
   },
   {
    "repo": "celtera/avendish-video-processor-template",
@@ -122,13 +122,13 @@
    "upstream": "celtera/avendish",
    "kind": "sha",
    "currentRef": "e6b99f3d8ccfce3fad55833d14949af545bfc1c3",
-   "targetRef": "6da68262a5b442561aca8048ed085c5b4e4ac962",
-   "targetDisplay": "6da68262a5b4 (main)",
-   "behindCommits": 2,
-   "behindDays": 12,
+   "targetRef": "94e50ad56eccccb87a0e92c870f5786e31b00866",
+   "targetDisplay": "94e50ad56ecc (main)",
+   "behindCommits": 3,
+   "behindDays": 13,
    "branch": "chore/bump-avendish-video-processor-template/avendish",
-   "title": "chore(deps): bump Avendish to 6da68262a5b4 (main)",
-   "compareUrl": "https://github.com/celtera/avendish/compare/e6b99f3d8ccfce3fad55833d14949af545bfc1c3...6da68262a5b442561aca8048ed085c5b4e4ac962"
+   "title": "chore(deps): bump Avendish to 94e50ad56ecc (main)",
+   "compareUrl": "https://github.com/celtera/avendish/compare/e6b99f3d8ccfce3fad55833d14949af545bfc1c3...94e50ad56eccccb87a0e92c870f5786e31b00866"
   },
   {
    "repo": "ossia/score-addon-contextfree",
@@ -138,13 +138,13 @@
    "upstream": "celtera/avendish",
    "kind": "sha",
    "currentRef": "e6b99f3d8ccfce3fad55833d14949af545bfc1c3",
-   "targetRef": "6da68262a5b442561aca8048ed085c5b4e4ac962",
-   "targetDisplay": "6da68262a5b4 (main)",
-   "behindCommits": 2,
-   "behindDays": 12,
+   "targetRef": "94e50ad56eccccb87a0e92c870f5786e31b00866",
+   "targetDisplay": "94e50ad56ecc (main)",
+   "behindCommits": 3,
+   "behindDays": 13,
    "branch": "chore/bump-score-addon-contextfree/avendish",
-   "title": "chore(deps): bump Avendish to 6da68262a5b4 (main)",
-   "compareUrl": "https://github.com/celtera/avendish/compare/e6b99f3d8ccfce3fad55833d14949af545bfc1c3...6da68262a5b442561aca8048ed085c5b4e4ac962"
+   "title": "chore(deps): bump Avendish to 94e50ad56ecc (main)",
+   "compareUrl": "https://github.com/celtera/avendish/compare/e6b99f3d8ccfce3fad55833d14949af545bfc1c3...94e50ad56eccccb87a0e92c870f5786e31b00866"
   },
   {
    "repo": "ossia/score-addon-cv",
@@ -154,13 +154,13 @@
    "upstream": "celtera/avendish",
    "kind": "sha",
    "currentRef": "e6b99f3d8ccfce3fad55833d14949af545bfc1c3",
-   "targetRef": "6da68262a5b442561aca8048ed085c5b4e4ac962",
-   "targetDisplay": "6da68262a5b4 (main)",
-   "behindCommits": 2,
-   "behindDays": 12,
+   "targetRef": "94e50ad56eccccb87a0e92c870f5786e31b00866",
+   "targetDisplay": "94e50ad56ecc (main)",
+   "behindCommits": 3,
+   "behindDays": 13,
    "branch": "chore/bump-score-addon-cv/avendish",
-   "title": "chore(deps): bump Avendish to 6da68262a5b4 (main)",
-   "compareUrl": "https://github.com/celtera/avendish/compare/e6b99f3d8ccfce3fad55833d14949af545bfc1c3...6da68262a5b442561aca8048ed085c5b4e4ac962"
+   "title": "chore(deps): bump Avendish to 94e50ad56ecc (main)",
+   "compareUrl": "https://github.com/celtera/avendish/compare/e6b99f3d8ccfce3fad55833d14949af545bfc1c3...94e50ad56eccccb87a0e92c870f5786e31b00866"
   },
   {
    "repo": "ossia/score-addon-essentia",
@@ -170,13 +170,13 @@
    "upstream": "celtera/avendish",
    "kind": "sha",
    "currentRef": "e6b99f3d8ccfce3fad55833d14949af545bfc1c3",
-   "targetRef": "6da68262a5b442561aca8048ed085c5b4e4ac962",
-   "targetDisplay": "6da68262a5b4 (main)",
-   "behindCommits": 2,
-   "behindDays": 12,
+   "targetRef": "94e50ad56eccccb87a0e92c870f5786e31b00866",
+   "targetDisplay": "94e50ad56ecc (main)",
+   "behindCommits": 3,
+   "behindDays": 13,
    "branch": "chore/bump-score-addon-essentia/avendish",
-   "title": "chore(deps): bump Avendish to 6da68262a5b4 (main)",
-   "compareUrl": "https://github.com/celtera/avendish/compare/e6b99f3d8ccfce3fad55833d14949af545bfc1c3...6da68262a5b442561aca8048ed085c5b4e4ac962"
+   "title": "chore(deps): bump Avendish to 94e50ad56ecc (main)",
+   "compareUrl": "https://github.com/celtera/avendish/compare/e6b99f3d8ccfce3fad55833d14949af545bfc1c3...94e50ad56eccccb87a0e92c870f5786e31b00866"
   },
   {
    "repo": "ossia/score-addon-jk",
@@ -186,13 +186,13 @@
    "upstream": "celtera/avendish",
    "kind": "sha",
    "currentRef": "e6b99f3d8ccfce3fad55833d14949af545bfc1c3",
-   "targetRef": "6da68262a5b442561aca8048ed085c5b4e4ac962",
-   "targetDisplay": "6da68262a5b4 (main)",
-   "behindCommits": 2,
-   "behindDays": 12,
+   "targetRef": "94e50ad56eccccb87a0e92c870f5786e31b00866",
+   "targetDisplay": "94e50ad56ecc (main)",
+   "behindCommits": 3,
+   "behindDays": 13,
    "branch": "chore/bump-score-addon-jk/avendish",
-   "title": "chore(deps): bump Avendish to 6da68262a5b4 (main)",
-   "compareUrl": "https://github.com/celtera/avendish/compare/e6b99f3d8ccfce3fad55833d14949af545bfc1c3...6da68262a5b442561aca8048ed085c5b4e4ac962"
+   "title": "chore(deps): bump Avendish to 94e50ad56ecc (main)",
+   "compareUrl": "https://github.com/celtera/avendish/compare/e6b99f3d8ccfce3fad55833d14949af545bfc1c3...94e50ad56eccccb87a0e92c870f5786e31b00866"
   },
   {
    "repo": "ossia/score-addon-librediffusion",
@@ -202,13 +202,13 @@
    "upstream": "celtera/avendish",
    "kind": "sha",
    "currentRef": "e6b99f3d8ccfce3fad55833d14949af545bfc1c3",
-   "targetRef": "6da68262a5b442561aca8048ed085c5b4e4ac962",
-   "targetDisplay": "6da68262a5b4 (main)",
-   "behindCommits": 2,
-   "behindDays": 12,
+   "targetRef": "94e50ad56eccccb87a0e92c870f5786e31b00866",
+   "targetDisplay": "94e50ad56ecc (main)",
+   "behindCommits": 3,
+   "behindDays": 13,
    "branch": "chore/bump-score-addon-librediffusion/avendish",
-   "title": "chore(deps): bump Avendish to 6da68262a5b4 (main)",
-   "compareUrl": "https://github.com/celtera/avendish/compare/e6b99f3d8ccfce3fad55833d14949af545bfc1c3...6da68262a5b442561aca8048ed085c5b4e4ac962"
+   "title": "chore(deps): bump Avendish to 94e50ad56ecc (main)",
+   "compareUrl": "https://github.com/celtera/avendish/compare/e6b99f3d8ccfce3fad55833d14949af545bfc1c3...94e50ad56eccccb87a0e92c870f5786e31b00866"
   },
   {
    "repo": "ossia/score-addon-ltc",
@@ -218,13 +218,13 @@
    "upstream": "celtera/avendish",
    "kind": "sha",
    "currentRef": "e6b99f3d8ccfce3fad55833d14949af545bfc1c3",
-   "targetRef": "6da68262a5b442561aca8048ed085c5b4e4ac962",
-   "targetDisplay": "6da68262a5b4 (main)",
-   "behindCommits": 2,
-   "behindDays": 12,
+   "targetRef": "94e50ad56eccccb87a0e92c870f5786e31b00866",
+   "targetDisplay": "94e50ad56ecc (main)",
+   "behindCommits": 3,
+   "behindDays": 13,
    "branch": "chore/bump-score-addon-ltc/avendish",
-   "title": "chore(deps): bump Avendish to 6da68262a5b4 (main)",
-   "compareUrl": "https://github.com/celtera/avendish/compare/e6b99f3d8ccfce3fad55833d14949af545bfc1c3...6da68262a5b442561aca8048ed085c5b4e4ac962"
+   "title": "chore(deps): bump Avendish to 94e50ad56ecc (main)",
+   "compareUrl": "https://github.com/celtera/avendish/compare/e6b99f3d8ccfce3fad55833d14949af545bfc1c3...94e50ad56eccccb87a0e92c870f5786e31b00866"
   },
   {
    "repo": "ossia/score-addon-puara",
@@ -234,13 +234,13 @@
    "upstream": "celtera/avendish",
    "kind": "sha",
    "currentRef": "e6b99f3d8ccfce3fad55833d14949af545bfc1c3",
-   "targetRef": "6da68262a5b442561aca8048ed085c5b4e4ac962",
-   "targetDisplay": "6da68262a5b4 (main)",
-   "behindCommits": 2,
-   "behindDays": 12,
+   "targetRef": "94e50ad56eccccb87a0e92c870f5786e31b00866",
+   "targetDisplay": "94e50ad56ecc (main)",
+   "behindCommits": 3,
+   "behindDays": 13,
    "branch": "chore/bump-score-addon-puara/avendish",
-   "title": "chore(deps): bump Avendish to 6da68262a5b4 (main)",
-   "compareUrl": "https://github.com/celtera/avendish/compare/e6b99f3d8ccfce3fad55833d14949af545bfc1c3...6da68262a5b442561aca8048ed085c5b4e4ac962"
+   "title": "chore(deps): bump Avendish to 94e50ad56ecc (main)",
+   "compareUrl": "https://github.com/celtera/avendish/compare/e6b99f3d8ccfce3fad55833d14949af545bfc1c3...94e50ad56eccccb87a0e92c870f5786e31b00866"
   }
  ]
 }
