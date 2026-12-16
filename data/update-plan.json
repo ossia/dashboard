@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T14:15:42.378Z",
+ "generatedAt": "2026-12-16T18:34:28.011Z",
  "enabled": true,
  "proposals": [
   {
@@ -17,22 +17,6 @@
    "branch": "chore/bump-sat-fheel-hrv-algorithms/avendish",
    "title": "chore(deps): bump Avendish to b3fe0b628d03 (main)",
    "compareUrl": "https://github.com/celtera/avendish/compare/0eaeb500beb98b341078404e97e899b9d3e35bf9...b3fe0b628d030fa6e3c2c03636e357c563225d65"
-  },
-  {
-   "repo": "ossia/score-addon-onnx",
-   "source": "cmake-fetchcontent",
-   "name": "Avendish",
-   "file": "CMakeLists.txt",
-   "upstream": "celtera/avendish",
-   "kind": "sha",
-   "currentRef": "558744dcd18657163a1d6955ed9992188e00e8ad",
-   "targetRef": "b3fe0b628d030fa6e3c2c03636e357c563225d65",
-   "targetDisplay": "b3fe0b628d03 (main)",
-   "behindCommits": 211,
-   "behindDays": 160,
-   "branch": "chore/bump-score-addon-onnx/avendish",
-   "title": "chore(deps): bump Avendish to b3fe0b628d03 (main)",
-   "compareUrl": "https://github.com/celtera/avendish/compare/558744dcd18657163a1d6955ed9992188e00e8ad...b3fe0b628d030fa6e3c2c03636e357c563225d65"
   },
   {
    "repo": "sat-mtl/sherpa-plugins",
@@ -241,6 +225,22 @@
    "branch": "chore/bump-score-addon-puara/avendish",
    "title": "chore(deps): bump Avendish to b3fe0b628d03 (main)",
    "compareUrl": "https://github.com/celtera/avendish/compare/e6b99f3d8ccfce3fad55833d14949af545bfc1c3...b3fe0b628d030fa6e3c2c03636e357c563225d65"
+  },
+  {
+   "repo": "ossia/score-addon-onnx",
+   "source": "cmake-fetchcontent",
+   "name": "Avendish",
+   "file": "CMakeLists.txt",
+   "upstream": "celtera/avendish",
+   "kind": "sha",
+   "currentRef": "13224fd23564ca46265efedd0c2684e3edccb720",
+   "targetRef": "b3fe0b628d030fa6e3c2c03636e357c563225d65",
+   "targetDisplay": "b3fe0b628d03 (main)",
+   "behindCommits": 2,
+   "behindDays": 0,
+   "branch": "chore/bump-score-addon-onnx/avendish",
+   "title": "chore(deps): bump Avendish to b3fe0b628d03 (main)",
+   "compareUrl": "https://github.com/celtera/avendish/compare/13224fd23564ca46265efedd0c2684e3edccb720...b3fe0b628d030fa6e3c2c03636e357c563225d65"
   }
  ]
 }
